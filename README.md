@@ -1,1 +1,4 @@
-# FeWo-direkt __ CSS Gate 2 In TheGym software development Training
+# FeWo-direkt __  Gate #2 In TheGym Software development training
+
+- CSS
+- Html/JS
